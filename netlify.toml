@@ -1,0 +1,6 @@
+# The site is a static PWA (plain HTML/CSS/JS, no framework or package manager)
+# that is stored in the repository as mangabsolute-webapp.zip.
+# The build simply extracts the archive and publishes the extracted folder.
+[build]
+  command = "rm -rf dist && unzip -o -q mangabsolute-webapp.zip -d dist"
+  publish = "dist/mangabsolute"
